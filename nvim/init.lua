@@ -156,6 +156,8 @@ vim.pack.add({
   'https://github.com/lewis6991/gitsigns.nvim',
   -- Formatting
   'https://github.com/stevearc/conform.nvim.git',
+  -- Render markdown in-buffer
+  'https://github.com/MeanderingProgrammer/render-markdown.nvim',
 })
 
 require('fzf-lua').setup { fzf_colors = true }
@@ -164,6 +166,7 @@ require('mini.pairs').setup {}
 require('mini.surround').setup {}
 require('quicker').setup {}
 require('gitsigns').setup {}
+require('render-markdown').setup {}
 
 -- LSP
 vim.lsp.config('clangd', {})
